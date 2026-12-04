@@ -7,4 +7,6 @@
 - [ADR-0005 Use vinoguessr.com as the passkey relying party ID](https://github.com/vinoguessr/vinoguessr-docs/blob/main/docs/adr/0005-passkey-relying-party-id.md)
 - [ADR-0006 Build the app for iOS and iPadOS only](https://github.com/vinoguessr/vinoguessr-docs/blob/main/docs/adr/0006-app-platforms.md)
 
+- [ADR-0007 Use Garuda for the API and generate OpenAPI from Swift](https://github.com/vinoguessr/vinoguessr-docs/blob/main/docs/adr/0007-garuda-api.md)
+
 A PR that adds or changes an ADR also updates this index.
