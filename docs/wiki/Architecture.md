@@ -9,4 +9,6 @@
 
 - [ADR-0007 Use Garuda for the API and generate OpenAPI from Swift](https://github.com/vinoguessr/vinoguessr-docs/blob/main/docs/adr/0007-garuda-api.md)
 
+- [ADR-0008 Generate GarudaPostgres queries with sqlc](https://github.com/vinoguessr/vinoguessr-docs/blob/main/docs/adr/0008-sqlc-data-access.md)
+
 A PR that adds or changes an ADR also updates this index.
