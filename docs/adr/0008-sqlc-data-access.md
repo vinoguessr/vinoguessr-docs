@@ -23,6 +23,7 @@ The owner requires sqlc for SQL access. sqlc analyzes PostgreSQL schemas and nam
 
 - Keep SQL strings in Swift: parameter binding protects values, but SQL statements remain unchecked until execution.
 - Use sqlc only for validation: this checks SQL syntax and types without making Swift callers use the analyzed parameter and result types.
+- Use `sqlc-gen-from-template`: this MIT-licensed plugin exposes sqlc analysis to a Go template. The referenced Swift example targets SQLiteNIO, so GarudaPostgres type mappings and validation would still belong to this repository. The JSON plugin keeps those checks and rendering in one tested Python module without adding a Go build toolchain.
 - Add the inspected community Swift generator: its license and GarudaPostgres integration are unresolved. Adding a separate runtime abstraction would also increase the scope of the Garuda migration.
 - Generate Go or another supported language: this would add a service or language boundary to an API that remains implemented in Swift.
 
@@ -39,6 +40,8 @@ This decision extends ADR-0007's database access details. It does not change Pos
 - [sqlc](https://github.com/sqlc-dev/sqlc)
 - [sqlc language support](https://docs.sqlc.dev/en/v1.31.1/reference/language-support.html)
 - [sqlc plugin interface](https://docs.sqlc.dev/en/v1.31.1/guides/plugins.html)
+- [Swift sqlc example using templates](https://zenn.dev/iceman/articles/d5231b8b4658ad)
+- [sqlc-gen-from-template](https://github.com/fdietze/sqlc-gen-from-template)
 - [Inspected community Swift generator](https://github.com/theproducer/sqlc-gen-swift)
 - [Garuda migration Issue](https://github.com/vinoguessr/vinoguessr-api/issues/440)
 - [Garuda implementation PR](https://github.com/vinoguessr/vinoguessr-api/pull/441)
